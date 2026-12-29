@@ -1,0 +1,34 @@
+
+# ==========================================
+# Multi-Agent Research System
+# Python Dependencies
+# ==========================================
+
+# LangChain Core and Framework
+langchain>=1.0,<2.0
+langchain-core>=1.0,<2.0
+langgraph>=1.0,<2.0
+
+# OpenAI LLM Integration
+langchain-openai
+
+# Tavily Web Search
+langchain-tavily
+
+# Web Scraping
+beautifulsoup4
+requests
+
+# Environment Variables and Configuration
+python-dotenv
+pydantic
+
+# HTTP and Async Support
+httpx
+aiohttp
+
+# Data Validation and Utilities
+typing-extensions
+
+# LangSmith - Tracing and Monitoring
+langsmith
